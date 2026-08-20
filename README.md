@@ -142,10 +142,8 @@ study_planner/
 
 - gui version using tkinter or pyqt
 - cloud synchronization
-- visual charts for statistics
-- email reminders for overdue tasks
-- pomodoro timer integration
-- mobile app version
+- visual charts, better and more detailed data representation for statistics
+- notifications
 
 ---
 
